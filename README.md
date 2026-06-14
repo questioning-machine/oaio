@@ -1,1 +1,1 @@
-### Thingking-Machine (oaio).
+### Questioning-Machine (oaio).
